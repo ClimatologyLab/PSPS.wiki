@@ -33,9 +33,11 @@ Liu C, et al. (2017) Continental-scale convection-permitting modeling of the cur
 Short K (2014) A spatial database of wildfires in the United States, 1992-2011. Earth Syst Sci Data 6:1–27.
 
 
-
+![](https://github.com/ClimatologyLab/PSPS/blob/master/wx_threshold_pge.png)
 **Figure S1**: Distribution of (left) minimum hourly relative humidity corresponding to locations and days with (blue) all observed powerline caused fires during Sep 2000-Oct 2013 on PG&E lands and (red) the largest 2% of fires that exceeded 100ha. (right) Same but showing the maximum hourly wind speed.
 
+![](https://github.com/ClimatologyLab/PSPS/blob/master/moisture_threshold_pge.png)
 **Figure S2**: Distribution of (from left to right) 10hr dead fuel moisture, 100hr dead fuel moisture, 1000hr dead fuel moisture, normalized soil moisture, and Energy Release Component corresponding to locations and days with (blue) all observed powerline caused fires during Sep 2000-Oct 2013 on PG&E lands and (red) the largest 2% of fires that exceeded 100ha. 
 
+![](https://github.com/ClimatologyLab/PSPS/blob/master/FigS3.png)
 **Figure S3**: Ignition location of powerline caused fires on PG&E lands during 2000-2013 for all fires (black dots) and fires > 100ha (red dots).
