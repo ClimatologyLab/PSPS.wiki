@@ -14,6 +14,9 @@ We complement our analysis using a dry fall vegetation experiment which fixes 10
 
 Finally, we use PG&E PSPS zones to map potential de-energization days on the basis of at least one hour of conditions meeting criteria were met. Given the propensity of transmission lines across PSPS zones we performed two calculations, one using all grid cells within each PSPS zone excluding those in National Forests which includes widespread lower-voltage transmission lines (D-lines), and the other limited to pixels containing T-1 transmission lines. Gridded 1-km population estimates for the year 2020 (15) were used to approximate the number of person-days directly affected by de-energization. This was accomplished by tabulating the number of residents within each PSPS polygon and assuming that de-energization occurs for the entire day meeting criteria and remains for the subsequent day given stated delays in restoring power by PG&E. We acknowledge the length of de-energizations is likely to vary substantially from event to event based on the magnitude of fire weather conditions and resultant impacts to infrastructure.
 
+
+***
+
 ## References
 
 Abatzoglou JT (2013) Development of gridded surface meteorological data for ecological applications and modelling. Int J Climatol 33(1):121–131.
@@ -31,6 +34,9 @@ Jolly W, et al. (2015) Climate-induced variations in global wildfire danger from
 Liu C, et al. (2017) Continental-scale convection-permitting modeling of the current and future climate of North America. Clim Dyn 49(1–2):71–95.
 
 Short K (2014) A spatial database of wildfires in the United States, 1992-2011. Earth Syst Sci Data 6:1–27.
+
+
+***
 
 
 ![](https://github.com/ClimatologyLab/PSPS/blob/master/wx_threshold_pge.png)
