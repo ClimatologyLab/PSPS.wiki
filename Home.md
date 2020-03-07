@@ -42,7 +42,7 @@ Short K (2014) A spatial database of wildfires in the United States, 1992-2011. 
 ![](https://github.com/ClimatologyLab/PSPS/blob/master/FigS3.png)
 **Figure S1**: Ignition location of powerline caused fires on PG&E lands during 2000-2013 for all fires (black dots) and fires > 40ha (red dots).
 
-![](https://github.com/ClimatologyLab/PSPS/blob/master/wx_threshold_pge.png)
+![](https://github.com/ClimatologyLab/PSPS/blob/master/figs2.png)
 **Figure S2**: Distribution of (left) minimum hourly relative humidity corresponding to locations and days with (blue) all observed powerline caused fires during Sep 2000-Oct 2013 on PG&E lands and (red) the largest 2% of fires that exceeded 40ha. (right) Same but showing the maximum hourly wind speed.
 
 ![](https://github.com/ClimatologyLab/PSPS/blob/master/moisture_threshold_pge.png)
