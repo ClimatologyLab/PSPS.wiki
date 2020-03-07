@@ -45,6 +45,6 @@ Short K (2014) A spatial database of wildfires in the United States, 1992-2011. 
 ![](https://github.com/ClimatologyLab/PSPS/blob/master/figs2.png)
 **Figure S2**: Distribution of (left) minimum hourly relative humidity corresponding to locations and days with (blue) all observed powerline caused fires during Sep 2000-Oct 2013 on PG&E lands and (red) the largest 2% of fires that exceeded 40ha. (right) Same but showing the maximum hourly wind speed.
 
-![](https://github.com/ClimatologyLab/PSPS/blob/master/figs3.png)
+![](https://github.com/ClimatologyLab/PSPS/blob/master/figs3a.png)
 **Figure S3**: Distribution of (from left to right) 10hr dead fuel moisture, 100hr dead fuel moisture, 1000hr dead fuel moisture, normalized soil moisture, and Energy Release Component corresponding to locations and days with (blue) all observed powerline caused fires during Sep 2000-Oct 2013 on PG&E lands and (red) the largest 2% of fires that exceeded 40ha. 
 
